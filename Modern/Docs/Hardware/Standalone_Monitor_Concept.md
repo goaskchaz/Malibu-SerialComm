@@ -1,4 +1,4 @@
-# Standalone Monitor — Preliminary Design Ideas (SM-PD-1.5)
+# SerialComm Future — Standalone Monitor — Preliminary Design Ideas (SM-PD-1.5)
 
 Status: concept only; not an approved implementation or mechanical drawing.
 
@@ -38,3 +38,6 @@ Bench prototype with simulated serial traffic first. Capture and logging indepen
 - [Historical system narrative](../../../Docs/Historical/Malibu_Hydro_SCADA_Historical_Document.md)
 
 Latest photorealistic concept rendering was generated in the design conversation; PNG attachment not yet committed. No hardware purchased.
+
+## Approved rendering
+Approved destination after directory migration: `Future/Docs/Hardware/Images/Standalone_Monitor_PD-1.5.png`. Binary upload and embedding remain pending.
